@@ -34,12 +34,6 @@ This repository hosts **partner-safe, portfolio documentation only**. It does **
 
 ---
 
-## Upload note (maintainers)
-
-When publishing to this GitHub repo, **remove** any obsolete `Maktabi - ERP intro & overview.md` file and use this `README.md` as the repository landing page. Branding for this pack is **Skolox only**.
-
----
-
 ## License & ownership
 
 Documentation © Skolox project / Atif Riaz. Intended for evaluation and portfolio use.
