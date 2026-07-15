@@ -11,6 +11,16 @@ This repository hosts **partner-safe, portfolio documentation only**. It does **
 
 ---
 
+## Live demo & website
+
+| | |
+|---|---|
+| **Website** | [skolox.com](https://skolox.com) |
+| **Live demo** | [demo.skolox.com](https://demo.skolox.com) |
+
+Try the product in the browser before diving into the architecture docs.
+---
+
 ## How to read this pack
 
 | Order | Document | Best for |
